@@ -1,0 +1,426 @@
+body{
+    font-family: Arial;
+    background:#0f172a;
+    color:white;
+    padding:20px;
+}
+
+h1{color:#38bdf8;}
+
+form{
+    background:#1e293b;
+    padding:15px;
+    border-radius:10px;
+}
+
+input,button{
+    padding:10px;
+    margin:5px;
+}
+
+button{
+    background:#38bdf8;
+    border:none;
+    cursor:pointer;
+}
+
+table{
+    width:100%;
+    background:#1e293b;
+    margin-top:10px;
+}
+
+td,th{
+    padding:10px;
+}
+
+.card{
+    background:#1e293b;
+    padding:10px;
+    margin-top:10px;
+    border-radius:10px;
+}
+
+.fade{
+    animation:fade .4s ease;
+}
+
+@keyframes fade{
+    from{opacity:0; transform:translateY(10px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* ===================================== */
+/* 🔵 INDEX - HOME DO SISTEMA */
+/* ===================================== */
+
+body.home {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0ea5e9, #1e3a8a);
+    color: white;
+    overflow-x: hidden;
+}
+
+/* efeito decorativo de fundo */
+.glow {
+    position: absolute;
+    width: 400px;
+    height: 400px;
+    background: rgba(255, 255, 255, 0.12);
+    filter: blur(100px);
+    border-radius: 50%;
+    top: -50px;
+    left: -50px;
+    animation: moveGlow 6s infinite alternate;
+}
+
+/* área central */
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    text-align: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+/* título principal */
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+    animation: fadeDown 1s ease;
+}
+
+/* subtítulo */
+.hero p {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+    animation: fadeDown 1.2s ease;
+}
+
+/* container dos cards */
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    animation: fadeUp 1.5s ease;
+}
+
+/* cards principais */
+.card {
+    background: white;
+    color: #0f172a;
+    padding: 25px;
+    border-radius: 15px;
+    width: 220px;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* título do card */
+.card h2 {
+    color: #1d4ed8;
+}
+
+/* botão */
+.button {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 10px 15px;
+    background: #1d4ed8;
+    color: white;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #0ea5e9;
+}
+
+/* animações */
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes moveGlow {
+    from { transform: translate(0,0); }
+    to { transform: translate(200px,150px); }
+}
+
+/* ============================= */
+/* BOTÕES GERAIS */
+/* ============================= */
+
+.btn-voltar {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    background: #1d4ed8;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-voltar:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+.btn-primary {
+    background: #1d4ed8;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background: #0ea5e9;
+    transform: scale(1.05);
+}
+
+.btn-danger {
+    background: #ef4444;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+}
+
+/* produto item no pedido */
+.produto-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 5px 0;
+    padding: 5px;
+    background: #1e293b;
+    border-radius: 6px;
+    color: white;
+}
+
+/* destaque pedido */
+.highlight {
+    border-left: 5px solid #f59e0b;
+}
+
+/* ========================= */
+/* TABELA MODERNA */
+/* ========================= */
+
+.table-modern {
+    width: 100%;
+    border-collapse: collapse;
+    background: #1e293b;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-modern th {
+    background: #0f172a;
+    padding: 12px;
+    text-align: left;
+    color: #38bdf8;
+}
+
+.table-modern td {
+    padding: 12px;
+    border-bottom: 1px solid #334155;
+}
+
+/* descrição alinhada */
+.desc-cell {
+    max-width: 250px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+/* ações alinhadas */
+.actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+/* botão padrão */
+.btn-primary {
+    background: #1d4ed8;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.btn-primary:hover {
+    background: #0ea5e9;
+}
+
+/* botão perigo */
+.btn-danger {
+    background: #ef4444;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.btn-danger:hover {
+    background: #dc2626;
+}
+
+/* ========================= */
+/* CARD DE PEDIDOS MODERNO */
+/* ========================= */
+
+.pedido-card{
+    background:#0f172a;
+    border-radius:12px;
+    padding:15px;
+    margin-top:15px;
+    box-shadow:0 6px 15px rgba(0,0,0,0.35);
+    border-left:4px solid #1d4ed8;
+}
+
+/* HEADER */
+.pedido-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.pedido-header h3 {
+    color: #fff;
+    margin: 0;
+}
+
+/* STATUS */
+.status {   
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.status.em-preparo {
+    background: #f59e0b;
+    color: #fff;
+}
+
+.status.pronto {
+    background: #22c55e;
+    color: #fff;
+}
+
+.status.entregue {
+    background: #3b82f6;
+    color: #fff;
+}
+
+/* INFO */
+.pedido-info p {
+    margin: 5px 0;
+    color: #cbd5e1;
+}
+
+/* BOTÕES */
+.pedido-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: 10px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 6px 10px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+.btn.blue {
+    background: #1d4ed8;
+    color: white;
+}
+
+.btn.yellow {
+    background: #f59e0b;
+    color: black;
+}
+
+.btn.green {
+    background: #22c55e;
+    color: black;
+}
+
+.btn.red {
+    background: #ef4444;
+    color: white;
+}
+
+.btn.print {
+    background: #334155;
+    color: white;
+}
+
+/* ========================= */
+/* COMBOBOX STATUS PEDIDO */
+/* ========================= */ 
+
+.status-form {
+    margin-top: 10px;
+}
+
+.status-select {
+    width: 160px;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #1e293b;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+    outline: none;
+    transition: 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.status-select:hover {
+    background: #334155;
+    transform: scale(1.02);
+}
+
+.status-select option {
+    background: #0f172a;
+    color: white;
+}
